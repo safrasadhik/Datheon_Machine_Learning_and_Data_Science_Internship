@@ -122,6 +122,8 @@ Datheon_Machine_Learning_-_Data_Science_Internship/
 │   └── sentiment_reviews.csv
 │
 └── README.md
+└── .gitignore
+
 
 ```
 
